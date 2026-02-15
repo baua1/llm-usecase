@@ -1,0 +1,11 @@
+from langchain_community.document_loaders import PyPDFLoader
+
+
+class PdfLoader:
+
+    def __init__(self,path):
+        self.path = path
+
+    def load(self):
+        loader = PyPDFLoader(self.path)
+        return loader.load()
